@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Site profissional de restaurante com menu, reservas e contactos.">
+  <title>Casa Aurora | Restaurante</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Casa Aurora">
+        <span class="brand-mark">CA</span>
+        <span>
+          <strong>Casa Aurora</strong>
+          <small>Cozinha mediterrânica contemporânea</small>
+        </span>
+      </a>
+
+      <nav class="nav">
+        <a href="#menu">Menu</a>
+        <a href="#reservas">Reservas</a>
+        <a href="#contactos">Contactos</a>
+      </nav>
+
+      <a class="ghost-button" href="#reservas">Reservar mesa</a>
+    </header>
+
+    <main id="inicio">
+      <section class="hero card">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Restaurante • Lisboa • Jantar e brunch</p>
+          <h1>Sabores elegantes, serviço atento e uma experiência memorável.</h1>
+          <p class="hero-text">
+            Na Casa Aurora, cada prato combina produto sazonal, técnica precisa e uma
+            atmosfera acolhedora. Um espaço pensado para jantares especiais,
+            encontros de negócios e celebrações íntimas.
+          </p>
+
+          <div class="hero-actions">
+            <a class="primary-button" href="#menu">Ver menu</a>
+            <a class="secondary-button" href="#contactos">Falar connosco</a>
+          </div>
+
+          <div class="hero-stats" aria-label="Destaques do restaurante">
+            <article>
+              <strong>15+</strong>
+              <span>anos de experiência</span>
+            </article>
+            <article>
+              <strong>4.8/5</strong>
+              <span>avaliação dos clientes</span>
+            </article>
+            <article>
+              <strong>100%</strong>
+              <span>ingredientes frescos</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero-panel reveal delay-1">
+          <div class="signature-card">
+            <p>Prato em destaque</p>
+            <h2>Bacalhau confitado com puré de grão e azeite de ervas</h2>
+            <span>€19</span>
+          </div>
+
+          <div class="hours-card">
+            <h3>Horário</h3>
+            <ul>
+              <li><span>Segunda - Quinta</span><strong>12:00 - 23:00</strong></li>
+              <li><span>Sexta - Sábado</span><strong>12:00 - 00:00</strong></li>
+              <li><span>Domingo</span><strong>12:00 - 22:00</strong></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="menu" class="content-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Menu</p>
+          <h2>Uma seleção curta, sazonal e bem executada.</h2>
+          <p>
+            Construímos um menu equilibrado entre pratos de assinatura, opções leves e sobremesas
+            com um toque clássico.
+          </p>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card reveal">
+            <span>Entradas</span>
+            <h3>Tártaro de novilho</h3>
+            <p>Mostarda antiga, gema curada, alcaparras fritas e tostas artesanais.</p>
+            <strong>€14</strong>
+          </article>
+          <article class="menu-card reveal delay-1">
+            <span>Peixe</span>
+            <h3>Robalo grelhado</h3>
+            <p>Legumes da época, molho citronette e batata nova assada.</p>
+            <strong>€21</strong>
+          </article>
+          <article class="menu-card reveal delay-2">
+            <span>Carne</span>
+            <h3>Rosbife de vitela</h3>
+            <p>Jus reduzido, milho assado e creme de parmesão.</p>
+            <strong>€23</strong>
+          </article>
+          <article class="menu-card reveal delay-3">
+            <span>Vegetariano</span>
+            <h3>Risoto de cogumelos</h3>
+            <p>Cogumelos silvestres, tomilho fresco e queijo curado.</p>
+            <strong>€18</strong>
+          </article>
+          <article class="menu-card reveal delay-4">
+            <span>Sobremesas</span>
+            <h3>Tarte de limão queimado</h3>
+            <p>Merengue suave, crumble de amêndoa e gelado de baunilha.</p>
+            <strong>€8</strong>
+          </article>
+          <article class="menu-card reveal delay-5">
+            <span>Cocktails</span>
+            <h3>Aurora Spritz</h3>
+            <p>Vinho branco, infusão de citrinos, licor leve e espuma aromática.</p>
+            <strong>€10</strong>
+          </article>
+        </div>
+      </section>
+
+      <section id="reservas" class="content-section booking-layout">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Reservas</p>
+          <h2>Reserve a sua mesa em menos de um minuto.</h2>
+          <p>
+            Preencha o formulário e a nossa equipa confirma a disponibilidade por telefone ou email.
+          </p>
+        </div>
+
+        <div class="booking-grid">
+          <form class="booking-form card reveal" id="reservation-form">
+            <div class="form-row">
+              <label>
+                Nome
+                <input type="text" name="name" placeholder="O seu nome" required>
+              </label>
+              <label>
+                Email
+                <input type="email" name="email" placeholder="nome@exemplo.com" required>
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label>
+                Telefone
+                <input type="tel" name="phone" placeholder="+351 912 000 000" required>
+              </label>
+              <label>
+                Nº de pessoas
+                <select name="guests" required>
+                  <option value="2">2 pessoas</option>
+                  <option value="3">3 pessoas</option>
+                  <option value="4">4 pessoas</option>
+                  <option value="6">6 pessoas</option>
+                  <option value="8">8 pessoas</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label>
+                Data
+                <input type="date" name="date" required>
+              </label>
+              <label>
+                Hora
+                <input type="time" name="time" required>
+              </label>
+            </div>
+
+            <label>
+              Pedido especial
+              <textarea name="notes" rows="4" placeholder="Alergias, ocasião especial ou preferências de mesa"></textarea>
+            </label>
+
+            <button class="primary-button" type="submit">Confirmar pedido de reserva</button>
+            <p class="form-feedback" id="form-feedback" aria-live="polite"></p>
+          </form>
+
+          <aside class="booking-info card reveal delay-1">
+            <h3>Informação útil</h3>
+            <ul class="info-list">
+              <li><span>Capacidade</span><strong>Até 60 pessoas</strong></li>
+              <li><span>Eventos</span><strong>Jantares privados e grupos</strong></li>
+              <li><span>Dress code</span><strong>Smart casual</strong></li>
+              <li><span>Política</span><strong>Cancelamento até 4h antes</strong></li>
+            </ul>
+
+            <div class="highlight-box">
+              <p>Chef’s table</p>
+              <strong>Experiência exclusiva à quinta e sexta mediante reserva.</strong>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="contactos" class="content-section contact-layout">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Contactos</p>
+          <h2>Estamos no centro da cidade, prontos para receber.</h2>
+          <p>
+            Fale connosco para reservas, eventos privados ou pedidos especiais.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <article class="contact-card reveal">
+            <h3>Contacto direto</h3>
+            <p><strong>Telefone:</strong> +351 210 000 000</p>
+            <p><strong>Email:</strong> reservas@casaaurora.pt</p>
+            <p><strong>Morada:</strong> Rua das Flores 24, 1200-000 Lisboa</p>
+          </article>
+
+          <article class="contact-card reveal delay-1">
+            <h3>Redes sociais</h3>
+            <p>Instagram: @casaaurora</p>
+            <p>Facebook: /casaaurora.restaurante</p>
+            <p>Tripadvisor: Casa Aurora Lisbon</p>
+          </article>
+
+          <article class="contact-card map-card reveal delay-2">
+            <div>
+              <p class="eyebrow">Como chegar</p>
+              <h3>A 3 minutos a pé da estação Baixa-Chiado.</h3>
+            </div>
+            <p>Estacionamento público, acesso facilitado e esplanada ao final da tarde.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
